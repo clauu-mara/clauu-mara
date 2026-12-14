@@ -3,6 +3,9 @@
 **I'm Claudia** - **Software Tester** for more then 5 years.
 
 🔭 I'm currently working as a QA on e-commerce web applications. I'm involved in both manual and automation testing, building and maintaining automated test solutions using C#, Selenium, and Playwright. I also work with SQL databases, Azure services, and CI/CD pipelines to support high-quality releases and efficient deployment processes.
+
+📫You can reach me at **https://www.linkedin.com/in/claudia-maraciuc/**
+
 <!--
 **clauu-mara/clauu-mara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
